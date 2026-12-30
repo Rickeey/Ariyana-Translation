@@ -39,6 +39,7 @@
     "claim_error_generic": "{user}: 认领语音所有权失败。",
     "permit_missing_user": "{emoji} 您必须提及用户或提供 ID。",
     "permit_cannot_permit_bot": "{emoji} 您不能授权机器人。",
+    "permit_cannot_permit_jailed": "{emoji} 你不能允许被关禁闭的成员。",
     "permit_success": "已授予 {user} 权限。",
     "permit_log_action": "用户已授权",
     "permit_log_user_field": "授权用户",

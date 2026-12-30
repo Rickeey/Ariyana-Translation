@@ -39,6 +39,7 @@
     "claim_error_generic": "{user}: Nie udało się przejąć własności głosu.",
     "permit_missing_user": "{emoji} Musisz wspomnieć użytkownika lub podać ID.",
     "permit_cannot_permit_bot": "{emoji} Nie możesz nadać uprawnień botowi.",
+    "permit_cannot_permit_jailed": "{emoji} Nie możesz udzielić dostępu uwięzionemu członkowi.",
     "permit_success": "Nadano uprawnienia dla {user}.",
     "permit_log_action": "Dozwolony Użytkownik",
     "permit_log_user_field": "Dozwolony Użytkownik",

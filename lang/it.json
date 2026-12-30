@@ -39,6 +39,7 @@
     "claim_error_generic": "{user}: Impossibile rivendicare la proprietà vocale.",
     "permit_missing_user": "{emoji} Devi menzionare un utente o fornire un ID.",
     "permit_cannot_permit_bot": "{emoji} Non puoi autorizzare il bot.",
+    "permit_cannot_permit_jailed": "{emoji} Non puoi autorizzare un membro incarcerato.",
     "permit_success": "Permesso concesso a {user}.",
     "permit_log_action": "Utente Autorizzato",
     "permit_log_user_field": "Utente Autorizzato",

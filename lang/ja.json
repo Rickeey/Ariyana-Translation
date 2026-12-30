@@ -39,6 +39,7 @@
     "claim_error_generic": "{user}: ボイス所有権の主張に失敗しました。",
     "permit_missing_user": "{emoji} ユーザーをメンションするか、ID を指定する必要があります。",
     "permit_cannot_permit_bot": "{emoji} ボットに権限を付与することはできません。",
+    "permit_cannot_permit_jailed": "{emoji} 監禁されているメンバーに許可を与えることはできません。",
     "permit_success": "{user} に権限を付与しました。",
     "permit_log_action": "ユーザーを許可",
     "permit_log_user_field": "許可されたユーザー",

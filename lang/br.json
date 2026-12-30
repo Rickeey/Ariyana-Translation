@@ -39,6 +39,7 @@
     "claim_error_generic": "{user}: Falha ao reivindicar a propriedade de voz.",
     "permit_missing_user": "{emoji} Você deve mencionar um usuário ou fornecer um ID.",
     "permit_cannot_permit_bot": "{emoji} Você não pode permitir o bot.",
+    "permit_cannot_permit_jailed": "{emoji} Você não pode permitir um membro preso.",
     "permit_success": "Permissão concedida a {user}.",
     "permit_log_action": "Usuário Permitido",
     "permit_log_user_field": "Usuário Permitido",

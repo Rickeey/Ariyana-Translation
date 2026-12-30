@@ -39,6 +39,7 @@
     "claim_error_generic": "{user}: Не удалось получить права владельца.",
     "permit_missing_user": "{emoji} Вы должны упомянуть пользователя или указать ID.",
     "permit_cannot_permit_bot": "{emoji} Вы не можете выдать разрешение боту.",
+    "permit_cannot_permit_jailed": "{emoji} Вы не можете выдать доступ заключённому участнику.",
     "permit_success": "Разрешение выдано пользователю {user}.",
     "permit_log_action": "Пользователь допущен",
     "permit_log_user_field": "Допущенный пользователь",
